@@ -1,0 +1,15 @@
+body{
+    margin:0;
+    overflow:hidden;
+    background:#000;
+}
+
+#menu{
+    position:absolute;
+    left:0;
+    top:0;
+    width:260px;
+    height:100%;
+    background:#111;
+    color:white;
+}
